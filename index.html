@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b63">
+  <title>SIAGA-JIWA | Pemantauan Psikososial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" aria-label="SIAGA-JIWA beranda">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span><b>SIAGA-JIWA</b><small>Ruang pemulihan bersama</small></span>
+    </a>
+    <div class="workspace-label">MENU UTAMA</div>
+    <nav class="nav">
+      <button class="nav-link active" data-page="dashboard"><span class="nav-icon">▦</span> Dashboard</button>
+      <button class="nav-link" data-page="children"><span class="nav-icon">♧</span> Data Anak</button>
+      <button class="nav-link" data-page="reports"><span class="nav-icon">＋</span> Pelaporan Komunitas <em>Demo</em></button>
+      <button class="nav-link" data-page="screening"><span class="nav-icon">◉</span> Skrining Berkala</button>
+      <button class="nav-link" data-page="monitoring"><span class="nav-icon">⌁</span> Pemantauan</button>
+      <button class="nav-link" data-page="plans"><span class="nav-icon">▤</span> Rencana Pendampingan</button>
+      <button class="nav-link" data-page="education"><span class="nav-icon">♡</span> Edukasi Psikososial</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="help-card"><div class="help-icon">✦</div><b>Ruang aman dimulai dari kepedulian.</b><p>Amati, dengarkan, dan dampingi tanpa menghakimi.</p></div>
+      <button class="nav-link" data-page="settings"><span class="nav-icon">⚙</span> Pengaturan</button>
+      <div class="profile-mini"><div class="avatar">DK</div><span><b>Konselor Demo</b><small>Petugas pendamping</small></span><span class="dots">•••</span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuToggle" aria-label="Buka menu">☰</button>
+      <div class="crumb">SIAGA-JIWA <span>/</span> <b id="pageCrumb">Dashboard</b></div>
+      <div class="top-actions"><span class="offline"><i></i> Mode demo</span><button class="icon-btn" title="Notifikasi">♧<b class="notification-dot"></b></button><div class="avatar">DK</div></div>
+    </header>
+
+    <section class="page active" id="page-dashboard">
+      <div class="welcome-row"><div><div class="eyebrow">RABU, 26 NOVEMBER 2026</div><h1>Selamat datang, Konselor.</h1><p class="muted">Mari lanjutkan pemantauan dan pendampingan anak hari ini.</p></div><button class="primary-btn" data-go="reports">＋ Catat Pengamatan</button></div>
+      <div class="notice"><span class="notice-icon">ⓘ</span><div><b>Ruang kerja</b><p>Seluruh data di website ini adalah data tiruan. Kategori risiko hanya penanda awal, bukan diagnosis. Keputusan tetap berada pada konselor.</p></div><button class="notice-close" aria-label="Tutup">×</button></div>
+      <div class="stats-grid">
+        <article class="stat-card"><div class="stat-top"><span>Anak terdata</span><span class="stat-icon blue">♧</span></div><strong id="statChildren">128</strong><small><span class="trend">↑ 8</span> dari periode sebelumnya</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Perlu ditinjau</span><span class="stat-icon amber">◷</span></div><strong id="statReview">12</strong><small>Menunggu peninjauan konselor</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Pendampingan aktif</span><span class="stat-icon green">♡</span></div><strong id="statActive">34</strong><small>Dalam pemantauan berkala</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Tindak lanjut hari ini</span><span class="stat-icon violet">✓</span></div><strong id="statToday">6</strong><small>Jadwal yang perlu diperhatikan</small></article>
+      </div>
+      <div class="content-grid">
+        <article class="panel chart-panel"><div class="panel-head"><div><h2>Ringkasan pemantauan</h2><p>Rata-rata skor dari periode terakhir</p></div><span class="select-label">6 bulan terakhir⌄</span></div><div class="chart-wrap"><div class="y-labels"><span>100</span><span>75</span><span>50</span><span>25</span><span>0</span></div><div class="chart" aria-label="Grafik skor pemantauan"><div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div><svg viewBox="0 0 600 190" preserveAspectRatio="none" role="img" aria-label="Grafik tren pemantauan"><defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3b82a8" stop-opacity=".22"/><stop offset="1" stop-color="#3b82a8" stop-opacity="0"/></linearGradient></defs><path d="M0 125 C45 115 55 96 100 105 S165 126 200 91 S265 78 300 87 S365 62 400 75 S465 52 500 58 S560 34 600 42 L600 190 L0 190Z" fill="url(#area)"/><path d="M0 125 C45 115 55 96 100 105 S165 126 200 91 S265 78 300 87 S365 62 400 75 S465 52 500 58 S560 34 600 42" fill="none" stroke="#347da1" stroke-width="3" stroke-linecap="round"/></svg><div class="x-labels"><span>Jun</span><span>Jul</span><span>Agu</span><span>Sep</span><span>Okt</span><span>Nov</span></div></div></div><div class="chart-legend"><span><i></i> Rata-rata skor pemantauan</span><small>Data ilustrasi</small></div></article>
+        <article class="panel distribution"><div class="panel-head"><div><h2>Kebutuhan pendampingan</h2><p>Distribusi data</p></div><button class="more-btn">•••</button></div><div class="donut-area"><div class="donut"><div><strong>128</strong><small>Anak</small></div></div><div class="legend-list"><div><i class="dot low"></i><span>Rendah</span><b>62</b></div><div><i class="dot medium"></i><span>Sedang</span><b>44</b></div><div><i class="dot high"></i><span>Tinggi</span><b>22</b></div></div></div><p class="footnote">Pengelompokan indikatif, perlu peninjauan konselor.</p></article>
+      </div>
+      <div class="content-grid lower-grid">
+        <article class="panel"><div class="panel-head"><div><h2>Perlu perhatian</h2><p>Data yang menunggu peninjauan</p></div><button class="text-btn" data-go="children">Lihat semua →</button></div><div class="table-wrap"><table><thead><tr><th>Nama anak</th><th>Wilayah</th><th>Indikator</th><th>Prioritas awal</th><th></th></tr></thead><tbody id="attentionRows"></tbody></table></div></article>
+        <article class="panel schedule"><div class="panel-head"><div><h2>Agenda tindak lanjut</h2><p>Rencana hari ini</p></div><button class="more-btn">•••</button></div><div class="agenda-item"><div class="agenda-time">09:00</div><div class="agenda-line"></div><div><b>Pertemuan dengan keluarga</b><small>Posko Blang Bintang · Anak A-024</small></div></div><div class="agenda-item"><div class="agenda-time">11:30</div><div class="agenda-line"></div><div><b>Koordinasi dengan guru</b><small>Sekolah komunitas · Anak A-031</small></div></div><div class="agenda-item"><div class="agenda-time">14:00</div><div class="agenda-line"></div><div><b>Evaluasi pemantauan</b><small>Posko Lambaro · Anak A-018</small></div></div><button class="outline-btn full" data-go="plans">Buka rencana pendampingan</button></article>
+      </div>
+    </section>
+
+    <section class="page" id="page-children">
+      <div class="page-heading"><div><div class="eyebrow">PENGELOLAAN DATA</div><h1>Data Anak</h1><p class="muted">Profil dan riwayat pemantauan anak dalam data.</p></div><button class="primary-btn" id="addChildBtn">＋ Tambah data anak</button></div>
+      <div class="panel"><div class="toolbar"><div class="searchbox">⌕ <input id="childSearch" placeholder="Cari nama atau kode anak..."></div><select id="riskFilter"><option value="all">Semua prioritas</option><option value="Tinggi">Prioritas tinggi</option><option value="Sedang">Prioritas sedang</option><option value="Rendah">Prioritas rendah</option></select></div><div class="table-wrap"><table><thead><tr><th>Profil anak</th><th>Kode</th><th>Wilayah</th><th>Pembaruan</th><th>Prioritas awal</th><th></th></tr></thead><tbody id="childrenRows"></tbody></table></div></div>
+    </section>
+
+    <section class="page" id="page-reports">
+      <div class="page-heading"><div><div class="eyebrow">MASUKAN KOMUNITAS</div><h1>Pelaporan Komunitas</h1><p class="muted">Catat pengamatan orang tua, guru, atau relawan terlatih.</p></div><span class="pill planned">Modul pengembangan</span></div>
+      <div class="notice"><span class="notice-icon">ⓘ</span><div><b>formulir</b><p>Dalam esai, formulir pelaporan komunitas masih direncanakan dan perlu dikembangkan serta diuji. Formulir ini hanya demonstrasi alur, bukan layanan pelaporan nyata.</p></div></div>
+      <div class="form-layout"><article class="panel form-panel"><h2>Formulir pengamatan awal</h2><p class="muted">Gunakan bahasa yang netral. Catat perilaku yang diamati, bukan memberi label pada anak.</p><form id="reportForm"><label>Kode anak<select id="reportChild" required></select></label><label>Peran pelapor<select required><option value="">Pilih peran</option><option>Orang tua / wali</option><option>Guru</option><option>Relawan terlatih</option></select></label><label>Lokasi pengamatan<input required placeholder="Contoh: Posko Kecamatan..."></label><div class="form-divider"></div><h3>Indikator yang diamati</h3><p class="muted small">Pilih indikator yang terlihat. Ini bukan alat diagnosis.</p><div class="check-list"><label><input type="checkbox" name="indicator" value="Takut hujan, gempa, atau suara keras"> <span><b>Ketakutan terhadap pemicu</b><small>Misalnya hujan, gempa, atau suara keras.</small></span></label><label><input type="checkbox" name="indicator" value="Kesulitan tidur"> <span><b>Kesulitan tidur</b><small>Misalnya sulit mulai tidur atau sering terbangun.</small></span></label><label><input type="checkbox" name="indicator" value="Kesulitan belajar dan berkonsentrasi"> <span><b>Kesulitan belajar dan berkonsentrasi</b><small>Perubahan perhatian atau aktivitas belajar.</small></span></label><label><input type="checkbox" name="indicator" value="Menarik diri dari lingkungan sosial"> <span><b>Menarik diri dari lingkungan sosial</b><small>Misalnya tidak lagi ikut bermain atau berinteraksi.</small></span></label></div><label>Catatan pengamatan<textarea id="reportNotes" rows="4" placeholder="Tuliskan apa yang diamati, kapan terjadi, dan konteksnya..."></textarea></label><button class="primary-btn" type="submit">Kirim laporan</button></form></article><aside class="panel side-info"><div class="info-icon">♡</div><h3>Prinsip pelaporan yang aman</h3><ul><li>Utamakan keselamatan dan kenyamanan anak.</li><li>Hindari pertanyaan yang memaksa anak menceritakan pengalaman traumatis.</li><li>Jaga kerahasiaan identitas dan informasi keluarga.</li><li>Serahkan penilaian dan keputusan kepada konselor.</li></ul><div class="mini-note">Laporan komunitas adalah sumber informasi awal, bukan diagnosis atau penetapan risiko.</div></aside></div>
+    </section>
+
+    <section class="page" id="page-screening">
+      <div class="page-heading"><div><div class="eyebrow">PENINJAUAN KEBUTUHAN</div><h1>Skrining Berkala</h1><p class="muted">Tinjau indikator psikososial secara terstruktur dan berkala.</p></div><span class="pill planned">Perlu validasi profesional</span></div>
+      <div class="notice"><span class="notice-icon">ⓘ</span><div><b>Bukan alat diagnosis</b><p>Indikator di bawah merangkum empat gejala awal yang disebut dalam esai. Hasil hanya membantu konselor menentukan hal yang perlu ditinjau lebih lanjut.</p></div></div>
+      <div class="panel"><div class="panel-head"><div><h2>Ringkasan indikator</h2><p>Contoh data ilustrasi berdasarkan catatan pemantauan</p></div></div><div class="indicator-grid"><div class="indicator-card"><span class="indicator-symbol">☂</span><b>Ketakutan terhadap pemicu</b><p>Hujan, gempa, atau suara keras.</p><strong>18 <small>catatan</small></strong></div><div class="indicator-card"><span class="indicator-symbol">☾</span><b>Kesulitan tidur</b><p>Sulit tidur atau sering terbangun.</p><strong>24 <small>catatan</small></strong></div><div class="indicator-card"><span class="indicator-symbol">▤</span><b>Kesulitan belajar</b><p>Konsentrasi dan daya ingat.</p><strong>31 <small>catatan</small></strong></div><div class="indicator-card"><span class="indicator-symbol">♡</span><b>Menarik diri</b><p>Menghindari teman dan aktivitas sosial.</p><strong>16 <small>catatan</small></strong></div></div><div class="callout-soft"><b>Catatan konselor</b><p>Amati perubahan dari waktu ke waktu, dengarkan anak dengan pendekatan sesuai usia, dan libatkan keluarga atau tenaga profesional sesuai kebutuhan.</p></div></div>
+    </section>
+
+    <section class="page" id="page-monitoring">
+      <div class="page-heading"><div><div class="eyebrow">PERKEMBANGAN ANAK</div><h1>Pemantauan</h1><p class="muted">Lihat riwayat pemantauan dan tindak lanjut yang perlu dilakukan.</p></div><span class="pill demo">Data ilustrasi</span></div>
+      <div class="stats-grid compact"><article class="stat-card"><div class="stat-top"><span>Pemantauan tercatat</span><span class="stat-icon blue">⌁</span></div><strong>246</strong><small>Entri</small></article><article class="stat-card"><div class="stat-top"><span>Perlu evaluasi</span><span class="stat-icon amber">◷</span></div><strong>12</strong><small>Menunggu tinjauan</small></article><article class="stat-card"><div class="stat-top"><span>Jadwal terencana</span><span class="stat-icon green">✓</span></div><strong>34</strong><small>Pendampingan aktif</small></article></div>
+      <div class="panel"><div class="panel-head"><div><h2>Riwayat pemantauan</h2><p>Contoh catatan perkembangan, bukan hasil klinis</p></div></div><div class="timeline"><div class="timeline-row"><div class="timeline-date">26 Nov 2026</div><div class="timeline-dot"></div><div><b>Peninjauan berkala dijadwalkan</b><p>Koordinasi konselor dengan keluarga dan pihak sekolah.</p></div><span class="pill medium">Terjadwal</span></div><div class="timeline-row"><div class="timeline-date">19 Nov 2026</div><div class="timeline-dot"></div><div><b>Catatan pengamatan diperbarui</b><p>Informasi dari pendamping komunitas ditinjau konselor.</p></div><span class="pill low">Ditinjau</span></div><div class="timeline-row"><div class="timeline-date">12 Nov 2026</div><div class="timeline-dot"></div><div><b>Rencana pendampingan disusun</b><p>Fokus pada rutinitas aman dan dukungan keluarga.</p></div><span class="pill low">Selesai</span></div></div></div>
+    </section>
+
+    <section class="page" id="page-plans">
+      <div class="page-heading"><div><div class="eyebrow">TINDAK LANJUT</div><h1>Rencana Pendampingan</h1><p class="muted">Contoh jadwal dan rencana individual yang dikelola konselor.</p></div><span class="pill planned">Modul perlu dikembangkan penuh</span></div>
+      <div class="panel"><div class="panel-head"><div><h2>Daftar tindak lanjut</h2><p>Data dan jadwal demonstrasi</p></div><button class="primary-btn" id="addPlanBtn">＋ Tambah rencana</button></div><div class="table-wrap"><table><thead><tr><th>Kode anak</th><th>Fokus pendampingan</th><th>Koordinasi</th><th>Jadwal</th><th>Status</th></tr></thead><tbody id="planRows"><tr><td><b>A-024</b></td><td>Dukungan rutinitas aman</td><td>Keluarga</td><td>26 Nov 2026</td><td><span class="pill medium">Terjadwal</span></td></tr><tr><td><b>A-031</b></td><td>Dukungan belajar bertahap</td><td>Guru</td><td>26 Nov 2026</td><td><span class="pill medium">Terjadwal</span></td></tr><tr><td><b>A-018</b></td><td>Pemantauan berkala</td><td>Keluarga & sekolah</td><td>27 Nov 2026</td><td><span class="pill low">Berjalan</span></td></tr></tbody></table></div></div>
+    </section>
+
+    <section class="page" id="page-education">
+      <div class="page-heading"><div><div class="eyebrow">PENGETAHUAN BERSAMA</div><h1>Edukasi Psikososial</h1><p class="muted">Panduan singkat untuk mendukung anak setelah situasi bencana.</p></div></div>
+      <div class="education-grid"><article class="edu-card"><div class="edu-art sky">☂</div><div class="edu-body"><span class="eyebrow">UNTUK ORANG TUA & PENDAMPING</span><h3>Mengenali perubahan perilaku anak</h3><p>Perhatikan perubahan tidur, konsentrasi, rasa takut, dan interaksi sosial. Amati dengan tenang tanpa memberi label.</p><button class="text-btn read-more" data-topic="recognize">Baca panduan →</button></div></article><article class="edu-card"><div class="edu-art peach">♡</div><div class="edu-body"><span class="eyebrow">PENDAMPINGAN</span><h3>Menciptakan rasa aman</h3><p>Bantu anak membangun rutinitas, berikan pilihan sederhana, dan hadir sebagai pendengar yang tidak menghakimi.</p><button class="text-btn read-more" data-topic="safe">Baca panduan →</button></div></article><article class="edu-card"><div class="edu-art mint">☼</div><div class="edu-body"><span class="eyebrow">KOLABORASI KOMUNITAS</span><h3>Kapan perlu menghubungi konselor?</h3><p>Jika perubahan menetap, mengganggu kegiatan sehari-hari, atau menimbulkan kekhawatiran, sampaikan kepada konselor.</p><button class="text-btn read-more" data-topic="help">Baca panduan →</button></div></article></div>
+      <div class="callout-soft"><b>Ingat: setiap anak memiliki respons yang berbeda.</b><p>Hindari memaksa anak bercerita. Jika ada kekhawatiran tentang keselamatan atau kebutuhan mendesak, segera hubungi tenaga profesional atau layanan perlindungan setempat.</p></div>
+    </section>
+
+    <section class="page" id="page-settings">
+      <div class="page-heading"><div><div class="eyebrow">PREFERENSI</div><h1>Pengaturan & Etika</h1><p class="muted">Prinsip penggunaan data dalam prototipe SIAGA-JIWA.</p></div></div>
+      <div class="settings-grid"><article class="panel"><h2>Perlindungan data</h2><div class="setting-row"><div><b>Persetujuan orang tua / wali</b><p>Data anak nyata hanya boleh diproses dengan dasar persetujuan yang sesuai.</p></div><span class="pill planned">Prinsip desain</span></div><div class="setting-row"><div><b>Akses berdasarkan peran</b><p>Hak akses perlu dibatasi sesuai tugas pengguna.</p></div><span class="pill planned">Belum tersedia</span></div><div class="setting-row"><div><b>Jejak audit dan enkripsi</b><p>Perlu dibangun sebelum penggunaan produksi.</p></div><span class="pill planned">Belum tersedia</span></div><div class="setting-row"><div><b>Data minimal dan kerahasiaan</b><p>Informasi hanya digunakan untuk tujuan pendampingan.</p></div><span class="pill planned">Prinsip desain</span></div></article><article class="panel"><h2>Status prototipe</h2><p class="muted">Website ini merupakan demonstrasi frontend. Data tersimpan lokal di browser untuk kebutuhan demo.</p><ul class="status-list"><li><span class="status-check">✓</span> Tampilan dashboard</li><li><span class="status-check">✓</span> Data tiruan dan localStorage</li><li><span class="status-check">✓</span> Formulir demonstrasi</li><li><span class="status-pending">○</span> Autentikasi dan server</li><li><span class="status-pending">○</span> Basis data produksi</li><li><span class="status-pending">○</span> Integrasi antarpengguna</li><li><span class="status-pending">○</span> Mode luring dan sinkronisasi</li></ul><button class="outline-btn full" id="resetDemo">Reset data demo</button></article></div>
+    </section>
+    <footer class="footer">SIAGA-JIWA · Inovasi pemantauan psikososial berbasis komunitas <span>Prototipe demonstrasi · Bukan layanan klinis</span></footer>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
